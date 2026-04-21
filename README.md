@@ -111,7 +111,7 @@ com.
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/yourusername/ebook-store.git
+   git clone https://github.com/yashpatil7017/E-book.git
    cd ebook-store
    ```
 
